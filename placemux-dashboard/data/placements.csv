@@ -1,0 +1,9 @@
+student_id,interview_cleared,placed,package_lpa
+1,True,False,0
+2,False,False,0
+3,True,True,8
+4,False,False,0
+5,True,True,12
+6,False,False,0
+7,True,True,10
+8,True,False,0

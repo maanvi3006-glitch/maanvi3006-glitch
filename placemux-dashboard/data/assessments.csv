@@ -1,0 +1,10 @@
+student_id,skill,score,passed,attempt_date
+1,Python,78,True,2026-05-01
+1,SQL,55,False,2026-05-03
+2,Python,40,False,2026-05-02
+3,SQL,88,True,2026-05-04
+4,Aptitude,35,False,2026-05-05
+5,Python,91,True,2026-05-06
+6,SQL,60,True,2026-05-07
+7,Aptitude,85,True,2026-05-08
+8,Python,73,True,2026-05-09
